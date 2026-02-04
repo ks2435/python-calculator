@@ -18,6 +18,4 @@ pip install -r requirements.txt
 
 ## Run tests
 
-pytest
-
-Test commit
+python3 -m pytest
